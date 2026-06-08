@@ -1,0 +1,89 @@
+1. Phân tích Input/Output
+Hàm find_student(records, student_id)
+
+Input:
+
+records: danh sách học viên
+student_id: mã học viên cần tìm
+
+Output:
+
+Trả về vị trí (index) của học viên trong danh sách
+Trả về -1 nếu không tìm thấy
+Hàm display_statements(records)
+
+Input:
+
+records
+
+Output:
+
+In toàn bộ thông tin học viên
+Tự động xác định trạng thái theo số điểm hiện có
+Hàm redeem_rewards(records)
+
+Input:
+
+records
+Mã học viên
+Số điểm cần tiêu
+
+Output:
+
+Cập nhật:
+current_points -= points
+spent_points += points
+Hàm appeal_score(records)
+
+Input:
+
+records
+Mã học viên
+Số điểm hoàn
+
+Output:
+
+Cập nhật:
+spent_points -= points
+current_points += points
+refunded_points += points
+Hàm activate_multiplier(records)
+
+Input:
+
+records
+Mã học viên
+Hệ số nhân mới
+
+Output:
+
+Cập nhật:
+multiplier = new_multiplier
+Hàm grade_assignment(records)
+
+Input:
+
+records
+Mã học viên
+Điểm gốc
+
+Output:
+
+Tính:
+real_points = base_points * multiplier
+Cập nhật:
+current_points += real_points
+2. Modular Design
+Hàm phụ trợ find_student()
+
+Thay vì viết:
+
+for student in records:
+
+ở nhiều chức năng khác nhau, ta gom logic tìm kiếm vào một hàm riêng.
+
+Lợi ích
+Tránh lặp code
+Dễ bảo trì
+Dễ mở rộng
+Chỉ sửa một nơi nếu thay đổi cách tìm kiếm

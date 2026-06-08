@@ -1,0 +1,27 @@
+FUNCTION redeem_rewards(records)
+
+    INPUT student_id
+    chuẩn hóa thành chữ hoa
+
+    index = find_student(records, student_id)
+
+    IF index == -1
+        báo lỗi
+        RETURN
+
+    INPUT points
+
+    IF points <= 0
+        báo lỗi
+        RETURN
+
+    IF points > current_points
+        báo lỗi
+        RETURN
+
+    current_points -= points
+    spent_points += points
+
+    thông báo thành công
+
+END FUNCTION
